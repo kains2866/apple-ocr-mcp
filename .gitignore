@@ -1,0 +1,14 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code local settings
+.claude/
+
+# Compiled binary (users build their own)
+ocr
+
+# macOS
+.DS_Store
